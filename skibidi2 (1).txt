@@ -1,0 +1,265 @@
+--// Anti load twice
+if getgenv().TBoyStarted then return end
+getgenv().TBoyStarted = true
+
+--// Services
+local Players = game:GetService("Players")
+local VIM = game:GetService("VirtualInputManager")
+local LocalPlayer = Players.LocalPlayer
+
+--// Floating Button
+local ScreenGui = Instance.new("ScreenGui")
+local ImageButton = Instance.new("ImageButton")
+local UICorner = Instance.new("UICorner")
+
+ScreenGui.Name = "TBoyFloat"
+ScreenGui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ResetOnSpawn = false
+
+ImageButton.Parent = ScreenGui
+ImageButton.Size = UDim2.new(0, 40, 0, 40)
+ImageButton.Position = UDim2.new(0.1, 0, 0.2, 0)
+ImageButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ImageButton.BorderSizePixel = 0
+ImageButton.Image = "rbxassetid://83190276951914"
+ImageButton.Active = true
+ImageButton.Draggable = true
+
+UICorner.CornerRadius = UDim.new(1, 0)
+UICorner.Parent = ImageButton
+
+-- Toggle Fluent GUI
+ImageButton.MouseButton1Click:Connect(function()
+	VIM:SendKeyEvent(true, Enum.KeyCode.End, false, game)
+	VIM:SendKeyEvent(false, Enum.KeyCode.End, false, game)
+end)
+
+--// Load Fluent
+repeat task.wait() until game:IsLoaded()
+
+local Fluent = loadstring(game:HttpGet(
+	"https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"
+))()
+
+local Window = Fluent:CreateWindow({
+	Title = "Minh Script Bdvn2",
+	SubTitle = "Bus Driver Vietnam 2",
+	TabWidth = 157,
+	Size = UDim2.fromOffset(450, 300),
+	Acrylic = true,
+	Theme = "Amethyst",
+	MinimizeKey = Enum.KeyCode.End
+})
+
+--// Tabs (giống script gốc)
+local Tabs = {
+	Main0 = Window:AddTab({ Title = "Linh Tinh" }),
+	Main1 = Window:AddTab({ Title = "Farm Tiền" }),
+	Main2 = Window:AddTab({ Title = "Kill All" }),
+	Main3 = Window:AddTab({ Title = "Fly Gui V3" }),
+	Main4 = Window:AddTab({ Title = "Music Gui" }),
+}
+
+--// Buttons (EXECUTE LUÔN)
+
+Tabs.Main0:AddButton({
+	Title = "Inf Yield",
+	Description = "Execute",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://rawscripts.net/raw/Universal-Script-inf-yeld-61578"
+		))()
+	end
+})
+
+Tabs.Main0:AddButton({
+	Title = "fly car",
+	Description = "Execute",
+	Callback = function()
+		 loadstring(game:HttpGet('https://raw.githubusercontent.com/ScpGuest666/Random-Roblox-script/refs/heads/main/Roblox%20Fe%20Vehicle%20Fly%20GUI%20script'))()
+	end
+}) 
+
+Tabs.Main0:AddButton({
+	Title = "lọ vương chí tôn",
+	Description = "Execute",
+	Callback = function()
+		 loadstring(game:HttpGet("https://raw.githubusercontent.com/yoursvexyyy/TROLL-SCRIPTS/refs/heads/main/jerk%20off%2Bfly"))()
+	end
+})
+
+Tabs.Main1:AddButton({
+	Title = "Farm Tiền",
+	Description = "LeKhoi",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://raw.githubusercontent.com/lekhoixyz981-dotcom/autofarm/refs/heads/main/autofarmv1"
+		))()
+	end
+})
+
+Tabs.Main2:AddButton({
+	Title = "Kill All",
+	Description = "Execute",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://rawscripts.net/raw/Universal-Script-Kill-All-Script-Universal-35633"
+		))()
+	end
+})
+
+Tabs.Main3:AddButton({
+	Title = "Fly GUI V3",
+	Description = "Execute",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://rawscripts.net/raw/Universal-Script-Fly-gui-v3-78856"
+		))()
+	end
+})
+
+Tabs.Main4:AddButton({
+	Title = "Music GUI",
+	Description = "Execute",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://raw.githubusercontent.com/Roblox-HttpSpy/my-Garbage/refs/heads/main/FeMusicExploit.lua"
+		))()
+	end
+})--// Anti load twice
+if getgenv().TBoyStarted then return end
+getgenv().TBoyStarted = true
+
+--// Services
+local Players = game:GetService("Players")
+local VIM = game:GetService("VirtualInputManager")
+local LocalPlayer = Players.LocalPlayer
+
+--// Floating Button
+local ScreenGui = Instance.new("ScreenGui")
+local ImageButton = Instance.new("ImageButton")
+local UICorner = Instance.new("UICorner")
+
+ScreenGui.Name = "TBoyFloat"
+ScreenGui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ResetOnSpawn = false
+
+ImageButton.Parent = ScreenGui
+ImageButton.Size = UDim2.new(0, 40, 0, 40)
+ImageButton.Position = UDim2.new(0.1, 0, 0.2, 0)
+ImageButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ImageButton.BorderSizePixel = 0
+ImageButton.Image = "rbxassetid://83190276951914"
+ImageButton.Active = true
+ImageButton.Draggable = true
+
+UICorner.CornerRadius = UDim.new(1, 0)
+UICorner.Parent = ImageButton
+
+-- Toggle Fluent GUI
+ImageButton.MouseButton1Click:Connect(function()
+	VIM:SendKeyEvent(true, Enum.KeyCode.End, false, game)
+	VIM:SendKeyEvent(false, Enum.KeyCode.End, false, game)
+end)
+
+--// Load Fluent
+repeat task.wait() until game:IsLoaded()
+
+local Fluent = loadstring(game:HttpGet(
+	"https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"
+))()
+
+local Window = Fluent:CreateWindow({
+	Title = "Minh Script Bdvn2",
+	SubTitle = "Bus Driver Vietnam 2",
+	TabWidth = 157,
+	Size = UDim2.fromOffset(450, 300),
+	Acrylic = true,
+	Theme = "Amethyst",
+	MinimizeKey = Enum.KeyCode.End
+})
+
+--// Tabs (giống script gốc)
+local Tabs = {
+	Main0 = Window:AddTab({ Title = "Linh Tinh" }),
+	Main1 = Window:AddTab({ Title = "Farm Tiền" }),
+	Main2 = Window:AddTab({ Title = "Kill All" }),
+	Main3 = Window:AddTab({ Title = "Fly Gui V3" }),
+	Main4 = Window:AddTab({ Title = "Music Gui" }),
+}
+
+--// Buttons (EXECUTE LUÔN)
+
+Tabs.Main0:AddButton({
+	Title = "Inf Yield",
+	Description = "Execute",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://rawscripts.net/raw/Universal-Script-inf-yeld-61578"
+		))()
+	end
+})
+
+Tabs.Main0:AddButton({
+	Title = "fly car",
+	Description = "Execute",
+	Callback = function()
+		 loadstring(game:HttpGet('https://raw.githubusercontent.com/ScpGuest666/Random-Roblox-script/refs/heads/main/Roblox%20Fe%20Vehicle%20Fly%20GUI%20script'))()
+	end
+}) 
+
+Tabs.Main0:AddButton({
+	Title = "super ring v4",
+	Description = "Execute",
+	Callback = function()
+		 loadstring(game:HttpGet("https://rawscripts.net/raw/Natural-Disaster-Survival-Super-Rings-Parts-V4-By-Lukas-24409"))()
+	end
+}) 
+
+Tabs.Main0:AddButton({
+	Title = "lọ vương chí tôn",
+	Description = "Execute",
+	Callback = function()
+		 loadstring(game:HttpGet("https://raw.githubusercontent.com/yoursvexyyy/TROLL-SCRIPTS/refs/heads/main/jerk%20off%2Bfly"))()
+	end
+})
+
+Tabs.Main1:AddButton({
+	Title = "Farm Tiền",
+	Description = "LeKhoi",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://raw.githubusercontent.com/lekhoixyz981-dotcom/autofarm/refs/heads/main/autofarmv1"
+		))()
+	end
+})
+
+Tabs.Main2:AddButton({
+	Title = "Kill All",
+	Description = "Execute",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://rawscripts.net/raw/Universal-Script-Kill-All-Script-Universal-35633"
+		))()
+	end
+})
+
+Tabs.Main3:AddButton({
+	Title = "Fly GUI V3",
+	Description = "Execute",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://rawscripts.net/raw/Universal-Script-Fly-gui-v3-78856"
+		))()
+	end
+})
+
+Tabs.Main4:AddButton({
+	Title = "Music GUI",
+	Description = "Execute",
+	Callback = function()
+		loadstring(game:HttpGet(
+			"https://raw.githubusercontent.com/Roblox-HttpSpy/my-Garbage/refs/heads/main/FeMusicExploit.lua"
+		))()
+	end
+})
